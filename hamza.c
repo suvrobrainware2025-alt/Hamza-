@@ -13,6 +13,5 @@ int main() {
     sum = a + b;
 
     cout << "Sum = " << sum << endl;
-
     return 0;
 }
